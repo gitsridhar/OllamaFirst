@@ -1,0 +1,12 @@
+{
+  "history": [
+    {
+      "role": "user",
+      "content": "add 2 and 5"
+    },
+    {
+      "role": "assistant",
+      "content": "42"
+    }
+  ]
+}
